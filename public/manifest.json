@@ -1,0 +1,19 @@
+{
+  "name": "DukaLedger — Tuckshop Stock & Credit Manager",
+  "short_name": "DukaLedger",
+  "description": "Offline-first POS, stock inventory, and customer credit manager with USD/ZiG dual currency support.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f2eb",
+  "theme_color": "#145A3E",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
